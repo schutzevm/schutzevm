@@ -2,9 +2,9 @@
 
 <img src="./assets/logo.png" width="275" alt="schutzevm" />
 
-<samp>16yo · evm &amp; web3 security researcher.</samp><br />
-<samp>├─ smart contracts · defi · protocol security</samp><br />
-<samp>└─ → <a href="https://github.com/schutzevm/audits">audits</a> (reports &amp; disclosures)</samp>
+<samp>16yo · web3 security researcher.</samp><br />
+<samp>├─ smart contracts · zk · core infra</samp><br />
+<samp>└─ <a href="https://github.com/schutzevm/audits">audits</a> (reports &amp; disclosures)</samp>
 
 <sub><samp>private audits &amp; reviews → dm on x / tg or mail.</samp></sub>
 
