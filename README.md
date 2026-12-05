@@ -8,6 +8,6 @@
 
 <sub><samp>private audits &amp; reviews → dm on x / tg or mail.</samp></sub>
 
-<a href="https://github.com/schutzevm?tab=repositories"><kbd>&nbsp;[ repositories ]&nbsp;</kbd></a> <a href="https://x.com/schutzevm"><kbd>&nbsp;[ x / twitter ]&nbsp;</kbd></a> <a href="https://t.me/schutzevm"><kbd>&nbsp;[ tg ]&nbsp;</kbd></a> <a href="mailto:0xschutze@gmail.com"><kbd>&nbsp;[ mail ]&nbsp;</kbd></a>
+<a href="https://schutzevm.xyz"><kbd>&nbsp;[ website ]&nbsp;</kbd></a> <a href="https://x.com/schutzevm"><kbd>&nbsp;[ x / twitter ]&nbsp;</kbd></a> <a href="https://t.me/schutzevm"><kbd>&nbsp;[ tg ]&nbsp;</kbd></a> <a href="mailto:contact@schutzevm.xyz"><kbd>&nbsp;[ mail ]&nbsp;</kbd></a>
 
 <br clear="right" />
